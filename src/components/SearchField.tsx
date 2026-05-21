@@ -20,7 +20,7 @@ export function SearchField({
 }: SearchFieldProps) {
   return (
     <View style={styles.container}>
-      <CoffeeIcon name="search" size={20} color={colors.coffee} />
+      <CoffeeIcon name="search" size={16} color={colors.coffee} />
       <TextInput
         value={value}
         placeholder={placeholder}
