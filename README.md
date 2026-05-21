@@ -1,22 +1,29 @@
 This is a React Native homework project for cross assignment 3.
 
+The app is based on a Figma coffee ordering prototype. The user flow is linear:
+search drink -> choose product -> checkout -> Apple Pay mock -> success message.
+
 ## Implemented UI Components
 
 The app screen is built from reusable React Native components stored in `src/components`:
 
-- `AppHeader` - logo, app title, subtitle and menu button.
-- `SearchField` - search input with a hint.
-- `CategoryList` - horizontal category selector.
-- `PromoBanner` - image banner with title, description and action button.
-- `ProductCard` - product image, title, category, price, rating and buy button.
-- `CustomButton` - reusable button with optional icon.
-- `RatingBadge` - compact rating indicator.
-- `SectionHeader` - reusable section title with optional action label.
+- `SearchField` - rounded search input from the menu/search screens.
+- `ToolbarButton` - Sort and Filter controls with an optional badge.
+- `ProductCard` - coffee image, drink name and price.
+- `BottomTabBar` - Menu, Favourites, Cart and Profile navigation.
+- `RecentSearchList` - recent search item with a remove action.
+- `CheckoutHeader` - checkout title bar with back button.
+- `PaymentOption` - Apple Pay and Credit card option cards.
+- `PayButton` - black Apple Pay action button.
+- `ApplePaySheet` - visual mock of the Apple Pay confirmation sheet.
+- `SuccessModal` - order confirmation dialog.
+- `CoffeeIcon` - wrapper around Lucide vector icons from `@react-native-vector-icons/lucide`.
 
 Shared colors, spacing, radii, typography and platform shadows are stored in `src/constants/theme.ts`.
 Demo data is stored in `src/data/products.ts`.
 
-The layout uses `useWindowDimensions` and changes the product grid between 1, 2 and 3 columns for different screen widths and orientations.
+The layout uses `useWindowDimensions` and keeps the prototype responsive for different screen widths and orientations.
+Icons use the optional `react-native-vector-icons` family package recommended in the homework tips.
 
 ## Screenshots
 

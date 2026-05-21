@@ -1,17 +1,33 @@
 import React from 'react';
-import { StyleSheet, Text, TextInput, View } from 'react-native';
-import { colors, radii, spacing, typography } from '../constants/theme';
+import { StyleSheet, TextInput, View } from 'react-native';
+import { colors, layout, radii, spacing, typography } from '../constants/theme';
+import { CoffeeIcon } from './CoffeeIcon';
 
 type SearchFieldProps = {
-  placeholder: string;
+  value: string;
+  placeholder?: string;
+  editable?: boolean;
+  autoFocus?: boolean;
+  onSubmit?: () => void;
 };
 
-export function SearchField({ placeholder }: SearchFieldProps) {
+export function SearchField({
+  value,
+  placeholder = 'Search',
+  editable = false,
+  autoFocus = false,
+  onSubmit,
+}: SearchFieldProps) {
   return (
     <View style={styles.container}>
-      <Text style={styles.icon}>⌕</Text>
+      <CoffeeIcon name="search" size={20} color={colors.coffee} />
       <TextInput
+        value={value}
         placeholder={placeholder}
+        editable={editable}
+        autoFocus={autoFocus}
+        returnKeyType="search"
+        onSubmitEditing={onSubmit}
         placeholderTextColor={colors.muted}
         style={styles.input}
       />
@@ -21,20 +37,13 @@ export function SearchField({ placeholder }: SearchFieldProps) {
 
 const styles = StyleSheet.create({
   container: {
-    minHeight: 52,
+    height: layout.controlHeight,
     flexDirection: 'row',
     alignItems: 'center',
     gap: spacing.sm,
     paddingHorizontal: spacing.lg,
-    borderRadius: radii.md,
+    borderRadius: radii.pill,
     backgroundColor: colors.surface,
-    borderWidth: 1,
-    borderColor: colors.border,
-  },
-  icon: {
-    color: colors.primary,
-    fontSize: 22,
-    fontWeight: '700',
   },
   input: {
     flex: 1,

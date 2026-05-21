@@ -1,60 +1,58 @@
-export type Category = {
-  id: string;
-  title: string;
-};
-
-export type Product = {
+export type CoffeeProduct = {
   id: string;
   title: string;
   price: string;
-  rating: number;
   imageUrl: string;
-  category: string;
 };
 
-export const categories: Category[] = [
-  { id: 'all', title: 'All' },
-  { id: 'chairs', title: 'Chairs' },
-  { id: 'tables', title: 'Tables' },
-  { id: 'lighting', title: 'Lighting' },
-  { id: 'decor', title: 'Decor' },
-];
+export type RecentSearch = {
+  id: string;
+  title: string;
+};
 
-export const products: Product[] = [
+export const recentSearches: RecentSearch[] = [{ id: 'cold', title: 'Cold' }];
+
+export const coffeeProducts: CoffeeProduct[] = [
   {
-    id: '1',
-    title: 'Nordic Lounge Chair',
-    price: '$129',
-    rating: 4.8,
-    category: 'Chairs',
+    id: 'americano',
+    title: 'Americano',
+    price: '$ 2.00',
     imageUrl:
-      'https://images.unsplash.com/photo-1501045661006-fcebe0257c3f?auto=format&fit=crop&w=900&q=80',
+      'https://images.unsplash.com/photo-1497935586351-b67a49e012bf?auto=format&fit=crop&w=700&q=80',
   },
   {
-    id: '2',
-    title: 'Walnut Coffee Table',
-    price: '$89',
-    rating: 4.6,
-    category: 'Tables',
+    id: 'latte',
+    title: 'Latte',
+    price: '$ 4.00',
     imageUrl:
-      'https://images.unsplash.com/photo-1499933374294-4584851497cc?auto=format&fit=crop&w=900&q=80',
+      'https://images.unsplash.com/photo-1541167760496-1628856ab772?auto=format&fit=crop&w=700&q=80',
   },
   {
-    id: '3',
-    title: 'Soft Floor Lamp',
-    price: '$64',
-    rating: 4.7,
-    category: 'Lighting',
+    id: 'lemonade',
+    title: 'Lemonade',
+    price: '$ 5.00',
     imageUrl:
-      'https://images.unsplash.com/photo-1513506003901-1e6a229e2d15?auto=format&fit=crop&w=900&q=80',
+      'https://images.unsplash.com/photo-1517959105821-eaf2591984ca?auto=format&fit=crop&w=700&q=80',
   },
   {
-    id: '4',
-    title: 'Ceramic Plant Pot',
-    price: '$32',
-    rating: 4.9,
-    category: 'Decor',
+    id: 'matcha',
+    title: 'Matcha',
+    price: '$ 6.00',
     imageUrl:
-      'https://images.unsplash.com/photo-1485955900006-10f4d324d411?auto=format&fit=crop&w=900&q=80',
+      'https://images.unsplash.com/photo-1515823064-d6e0c04616a7?auto=format&fit=crop&w=700&q=80',
+  },
+  {
+    id: 'flat-white',
+    title: 'Flat White',
+    price: '$ 4.50',
+    imageUrl:
+      'https://images.unsplash.com/photo-1517701604599-bb29b565090c?auto=format&fit=crop&w=700&q=80',
+  },
+  {
+    id: 'spiced-tea',
+    title: 'Spiced Tea',
+    price: '$ 3.50',
+    imageUrl:
+      'https://images.unsplash.com/photo-1547825407-2d060104b7f8?auto=format&fit=crop&w=700&q=80',
   },
 ];
