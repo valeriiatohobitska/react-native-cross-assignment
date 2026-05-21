@@ -1,5 +1,11 @@
 This is a React Native homework project for cross assignment 3.
 
+![Coffee app menu screen](image.png)
+![Coffee app search screen](image-1.png)
+![Coffee app checkout screen](image-2.png)
+![Coffee app Apple Pay confirmation screen](image-3.png)
+![Coffee app success modal](image-4.png)
+
 The app is based on a Figma coffee ordering prototype. The user flow is linear:
 search drink -> choose product -> checkout -> Apple Pay mock -> success message.
 
